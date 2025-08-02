@@ -1,0 +1,37 @@
+#khan {
+height: 100px;
+background-color: rgb(0, 0, 0);
+color: white;
+font-size: 26px;
+margin-top: 24px;
+padding: 20px; 
+text-align: center;
+padding-top: 40px;
+
+}
+h1{
+    text-align: center;
+}
+button{
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 150px;
+    margin-top: 10px;
+    margin-left: 20px;
+    font-size: 20px;
+    border-radius: 10px ;
+    box-shadow: 5px 6px 4px rgb(222, 127, 127);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+   
+}
+.lala{
+display: flex;
+align-items: center;
+justify-content: center;
+
+height: 100px;
+width: 100%;
+
+}
